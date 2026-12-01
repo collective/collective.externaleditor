@@ -1,10 +1,10 @@
-from setuptools import find_packages
+from setuptools import find_namespace_packages
 from setuptools import setup
 
 import os
 
 
-version = "2.0.1.dev0"
+version = "3.0.0.dev0"
 
 setup(
     name="collective.externaleditor",
@@ -44,8 +44,7 @@ setup(
         "Tracker": "https://github.com/collective/collective.externaleditor/issues",
     },
     license="GPL",
-    packages=find_packages(exclude=["ez_setup"]),
-    namespace_packages=["collective"],
+    packages=find_namespace_packages(include=["collective.*"]),
     include_package_data=True,
     zip_safe=False,
     install_requires=[
