@@ -1,7 +1,7 @@
 Changelog
 =========
 
-3.0.0 (unreleased)
+3.0.0 (2026-12-02)
 ------------------
 
 - Show Plone's ``extedit`` document action only when external editing is
