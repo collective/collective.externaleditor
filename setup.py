@@ -38,7 +38,7 @@ setup(
     author="atReal",
     author_email="contact@atreal.net",
     url="https://github.com/collective/collective.externaleditor/",
-    projext_urls={
+    project_urls={
         "PyPI": "https://pypi.org/project/collective.externaleditor/",
         "Source": "https://github.com/collective/collective.externaleditor",
         "Tracker": "https://github.com/collective/collective.externaleditor/issues",
