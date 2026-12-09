@@ -1,4 +1,7 @@
 from collective.externaleditor.browser.controlpanel import IExternalEditorSchema
+from collective.externaleditor.setuphandlers import OUR_EXPR
+from collective.externaleditor.setuphandlers import PLONE_EXPRS
+from collective.externaleditor.setuphandlers import replace_extedit_condition
 from plone.registry.interfaces import IRegistry
 from zope.component import getUtility
 from zope.component.hooks import getSite
@@ -30,3 +33,8 @@ def migrate_to_registry(context):
         settings.ext_editor = ext_editor
     if externaleditor_enabled_types is not _marker:
         settings.externaleditor_enabled_types = externaleditor_enabled_types
+
+
+def fix_extedit_condition(context):
+    portal = getSite()
+    replace_extedit_condition(portal, PLONE_EXPRS, OUR_EXPR)

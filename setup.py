@@ -54,6 +54,8 @@ setup(
         "Products.ExternalEditor>=1.1.0dev",
         "Products.GenericSetup",
         "Products.statusmessages",
+        "packaging",
+        "plone.api",
         "setuptools",
         # -*- Extra requirements: -*-
     ],
