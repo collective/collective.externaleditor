@@ -25,6 +25,7 @@
       description="Installs the collective.externaleditor package"
       provides="Products.GenericSetup.interfaces.EXTENSION"
       directory="profiles/default"
+      post_handler=".setuphandlers.post_install"
       />
 
   <genericsetup:registerProfile
@@ -33,6 +34,7 @@
       description="Uninstalls the collective.externaleditor package"
       provides="Products.GenericSetup.interfaces.EXTENSION"
       directory="profiles/uninstall"
+      post_handler=".setuphandlers.uninstall"
       />
 
   <genericsetup:upgradeStep
@@ -45,12 +47,12 @@
       sortkey="1"
       />
 
-  <genericsetup:upgradeDepends
-      title="Show the extedit action only when external editing is available"
+  <genericsetup:upgradeStep
+      title="Show the extedit action only when external editing is available, unless its condition was customized"
       profile="collective.externaleditor:default"
       source="1001"
       destination="1002"
-      import_steps="actions"
+      handler=".upgrades.fix_extedit_condition"
       />
 
 </configure>

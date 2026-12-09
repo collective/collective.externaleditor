@@ -4,7 +4,9 @@ Changelog
 3.0.1 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- Handle the ``extedit`` action condition (at install, upgrade or
+  uninstall) only when it wasn't customized before
+  [laulaz]
 
 
 3.0.0 (2026-12-02)
